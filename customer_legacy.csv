@@ -1,0 +1,6 @@
+customer_id,name,age,country,email,signup_date,is_active
+1,Alice,32,CH,alice@gmail.com,2022-01-10,true
+2,Bob,45,DE,bob@yahoo.com,2021-03-14,true
+3,Charlie,29,CH,charlie@gmail.com,2023-02-01,false
+4,David,17,CH,david@gmail.com,2023-05-20,true
+5,Eva,38,FR,eva@gmail.com,2022-11-11,true
